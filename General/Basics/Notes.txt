@@ -1,1 +1,0 @@
-These are some basics java programs that covers arrays, conditional statements, loops, handling input and output, ternary operator, etc
