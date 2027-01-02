@@ -1,1 +1,1 @@
-
+This folder have some basic java programs, like printing, taking inputs, arrays, conditional statements, loops, etc
